@@ -1,0 +1,7 @@
+{
+  "name": "STUDY123 EXCHANGE 2025",
+  "description": "A Prehistoric Mario Christmas gift exchange registration app for STUDY123.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
